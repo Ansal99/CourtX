@@ -1,8 +1,3 @@
-"""
-CourtX — Court Case Outcome Predictor
-Run: python -m streamlit run streamlit_app.py
-"""
-
 import os
 import json
 import joblib
